@@ -1,0 +1,11 @@
+{
+  "name": "admin-api",
+  "description": "Call, explore, and generate client code for the Validation Cloud Node API Admin API — manage RPC endpoints, read account usage and quota, and list supported chains and compute-unit costs from /admin/v1.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Validation Cloud",
+    "url": "https://validationcloud.io"
+  },
+  "homepage": "https://docs.validationcloud.io",
+  "keywords": ["validation-cloud", "admin-api", "rpc", "blockchain"]
+}

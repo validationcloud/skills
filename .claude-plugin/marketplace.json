@@ -1,0 +1,18 @@
+{
+  "name": "validationcloud",
+  "owner": {
+    "name": "Validation Cloud",
+    "url": "https://validationcloud.io"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for working with Validation Cloud products."
+  },
+  "plugins": [
+    {
+      "name": "admin-api",
+      "source": "./plugins/admin-api",
+      "description": "Call, explore, and generate code for the Validation Cloud Node API Admin API.",
+      "version": "0.1.0"
+    }
+  ]
+}
